@@ -1,0 +1,27 @@
+<RCC>
+  <qresource prefix="/">
+    <file>stuff/forest.png</file>
+    <file>stuff/forest2.png</file>
+    <file>stuff/forestBig.png</file>
+    <file>stuff/forestSmall.png</file>
+    <file>stuff/hand.png</file>
+    <file>stuff/hp_bar_1.png</file>
+    <file>stuff/hp_bar_2.png</file>
+    <file>stuff/hp_bar_3.png</file>
+    <file>stuff/hp_bar_4.png</file>
+    <file>stuff/hp_bar_dead.png</file>
+    <file>stuff/kal.png</file>
+    <file>stuff/kiss.png</file>
+    <file>stuff/menu.png</file>
+    <file>stuff/neko.png</file>
+    <file>stuff/pie.png</file>
+    <file>stuff/porridge.png</file>
+    <file>stuff/raspberry.png</file>
+    <file>stuff/tide.png</file>
+    <file>stuff/wise.png</file>
+    <file>stuff/zoom1.png</file>
+    <file>stuff/zoom2.png</file>
+    <file>stuff/zoom3.png</file>
+  </qresource>
+</RCC>
+
